@@ -1,0 +1,14 @@
+[project]
+name = "query"
+version = "0.1.0"
+description = "Query util for r7legion project in planning service"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "typing-extensions>=4.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+]
